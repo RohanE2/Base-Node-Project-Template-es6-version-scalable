@@ -20,6 +20,7 @@ module.exports = (sequelize, DataTypes) => {
   }, {
     sequelize,
     modelName: 'DepartmentPermission',
+    paranoid: true,
   });
   return DepartmentPermission;
 };

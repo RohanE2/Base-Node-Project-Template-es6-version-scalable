@@ -23,6 +23,7 @@ module.exports = (sequelize, DataTypes) => {
   }, {
     sequelize,
     modelName: 'Shift',
+    paranoid: true,
   });
   return Shift;
 };
